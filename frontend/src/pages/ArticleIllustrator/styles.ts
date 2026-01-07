@@ -1,0 +1,50 @@
+// 视觉风格选项（与后端 VISUAL_STYLES 完全对应）
+// prompt_prefix 是详细的风格描述，会拼接到生图提示词中
+export const STYLE_OPTIONS = [
+  // 通用风格
+  { id: 'tech_future', name: '科技未来风', icon: '🔬', desc: '蓝紫色调，发光效果', category: '通用', prompt_prefix: '(科技未来风:1.5)，深蓝紫色调，霓虹发光效果，全息投影，金属质感，未来科技感，禁止古风禁止手绘，' },
+  { id: 'news_simple', name: '简约信息风', icon: '📰', desc: '干净排版，清晰易读', category: '通用', prompt_prefix: '(简约信息风:1.5)，干净排版，清晰易读，白色背景，极简设计，禁止华丽装饰，' },
+  { id: 'artistic_mood', name: '唯美意境风', icon: '🌸', desc: '柔和光影，诗意氛围', category: '通用', prompt_prefix: '(唯美意境风:1.5)，柔和光影，诗意朦胧，淡雅色调，梦幻氛围，禁止写实禁止硬边缘，' },
+  { id: 'fun_illustration', name: '趣味插画风', icon: '🎨', desc: '可爱卡通，色彩丰富', category: '通用', prompt_prefix: '(趣味插画风:1.5)，可爱卡通，鲜艳色彩，扁平化设计，活泼氛围，禁止写实，' },
+  { id: 'warm_healing', name: '温暖治愈风', icon: '☀️', desc: '柔和暖色调，舒适氛围', category: '通用', prompt_prefix: '(温暖治愈风:1.5)，柔和暖色调，舒适温馨，治愈系氛围，禁止冷色调，' },
+  { id: 'photo_realistic', name: '摄影纪实风', icon: '📷', desc: '真实自然，高清细节', category: '通用', prompt_prefix: '(摄影纪实风:1.5)，真实自然，高清细节，专业摄影，禁止卡通禁止手绘，' },
+  { id: 'food_tempting', name: '美食诱人风', icon: '🍜', desc: '色泽诱人，暖色调光影', category: '通用', prompt_prefix: '(美食诱人风:1.5)，色泽诱人，暖色调光影，食欲感，禁止冷色调，' },
+  { id: 'fashion_magazine', name: '时尚杂志风', icon: '👗', desc: '高级感，大片质感', category: '通用', prompt_prefix: '(时尚杂志风:1.5)，高级感，大片质感，时尚摄影，禁止卡通，' },
+  { id: 'business_minimal', name: '商务简约风', icon: '💼', desc: '专业稳重，极简', category: '通用', prompt_prefix: '(商务简约风:1.5)，专业稳重，极简设计，商务风格，禁止花哨，' },
+  { id: 'fresh_education', name: '清新教育风', icon: '📚', desc: '明亮活泼，知识感', category: '通用', prompt_prefix: '(清新教育风:1.5)，明亮活泼，知识感，青春校园风，禁止暗色调，' },
+  { id: 'natural_health', name: '自然健康风', icon: '🌿', desc: '绿色生态，清新自然', category: '通用', prompt_prefix: '(自然健康风:1.5)，绿色生态，清新自然，健康风格，禁止工业感，' },
+  { id: 'dynamic_energy', name: '动感活力风', icon: '⚡', desc: '运动感，充满能量', category: '通用', prompt_prefix: '(动感活力风:1.5)，运动感，充满能量，动态构图，禁止静态，' },
+  { id: 'cyber_cool', name: '赛博炫酷风', icon: '🎮', desc: '霓虹灯效果，炫酷未来', category: '通用', prompt_prefix: '(赛博朋克风:1.5)，霓虹灯效果，炫酷未来，黑暗城市，禁止古风禁止自然，' },
+  { id: 'artistic_atmosphere', name: '艺术氛围风', icon: '🎭', desc: '高雅格调，艺术气息', category: '通用', prompt_prefix: '(艺术氛围风:1.5)，高雅格调，艺术气息，文艺范，禁止俗气，' },
+  { id: 'cute_kawaii', name: '可爱萌系风', icon: '🐱', desc: '粉嫩配色，圆润造型', category: '通用', prompt_prefix: '(可爱萌系风:1.5)，粉嫩配色，圆润造型，Q版风格，禁止写实禁止暗色，' },
+  { id: 'warm_family', name: '温馨家庭风', icon: '🏠', desc: '暖色调，温馨场景', category: '通用', prompt_prefix: '(温馨家庭风:1.5)，暖色调，温馨场景，家庭氛围，禁止冷色调，' },
+  { id: 'hand_drawn', name: '手绘插画风', icon: '✏️', desc: '铅笔质感，水彩效果', category: '通用', prompt_prefix: '(手绘插画风:1.5)，铅笔质感，水彩效果，手绘感，禁止3D禁止写实，' },
+  { id: 'finance_data', name: '金融数据风', icon: '📈', desc: '图表可视化，专业商务', category: '通用', prompt_prefix: '(金融数据风:1.5)，图表可视化，专业商务，数据分析，禁止卡通，' },
+  { id: 'movie_scene', name: '电影分镜风', icon: '🎬', desc: '电影感构图，戏剧性光影', category: '通用', prompt_prefix: '(电影分镜风:1.5)，电影感构图，戏剧性光影，宽银幕，禁止卡通，' },
+  
+  // 艺术表现风格
+  { id: '3d_render', name: '3D渲染风', icon: '🎲', desc: '三维立体，精致建模', category: '艺术', prompt_prefix: '(3D渲染风:1.5)，三维立体，精致建模，C4D风格，禁止2D禁止手绘，' },
+  { id: '3d_cartoon', name: '3D卡通风', icon: '🧸', desc: '皮克斯风格，可爱圆润', category: '艺术', prompt_prefix: '(3D卡通风:1.5)，皮克斯风格，可爱圆润，动画电影质感，禁止2D禁止写实，' },
+  { id: 'anime_style', name: '日系动漫风', icon: '🎌', desc: '精致细腻，色彩鲜艳', category: '艺术', prompt_prefix: '(日系动漫风:1.5)，精致细腻，色彩鲜艳，大眼睛，anime style，禁止写实禁止3D，' },
+  { id: 'anime_classic', name: '经典动漫风', icon: '📺', desc: '经典赛璐璐，鲜艳色彩', category: '艺术', prompt_prefix: '(经典动漫风:1.5)，赛璐璐上色，鲜艳色彩，90年代动画风格，禁止写实，' },
+  { id: 'anime_modern', name: '现代动漫风', icon: '✨', desc: '精致作画，光影细腻', category: '艺术', prompt_prefix: '(现代动漫风:1.5)，精致作画，光影细腻，新番风格，禁止写实禁止3D，' },
+  { id: 'line_art', name: '线稿勾勒风', icon: '🖊️', desc: '黑白线稿，干净利落', category: '艺术', prompt_prefix: '(线稿勾勒风:1.5)，黑白线稿，干净利落，手绘线条，禁止上色禁止3D，' },
+  { id: 'sketch_style', name: '素描速写风', icon: '📝', desc: '铅笔质感，明暗对比', category: '艺术', prompt_prefix: '(素描速写风:1.5)，铅笔质感，明暗对比，素描效果，禁止彩色禁止3D，' },
+  { id: 'comic_funny', name: '搞笑漫画风', icon: '😂', desc: '夸张表情，简笔画', category: '艺术', prompt_prefix: '(搞笑漫画风:1.5)，夸张表情，简笔画风格，喜剧效果，禁止写实，' },
+  { id: 'watercolor_ink', name: '水彩水墨风', icon: '🖌️', desc: '晕染效果，透明感', category: '艺术', prompt_prefix: '(水彩水墨风:1.5)，晕染效果，透明感，中国风水墨，禁止3D禁止硬边缘，' },
+  { id: 'pixel_art', name: '像素复古风', icon: '👾', desc: '复古游戏，马赛克质感', category: '艺术', prompt_prefix: '(像素复古风:1.5)，复古游戏，马赛克质感，8bit风格，禁止高清禁止写实，' },
+  { id: 'oil_painting', name: '油画厚涂风', icon: '🎨', desc: '厚涂质感，笔触明显', category: '艺术', prompt_prefix: '(油画厚涂风:1.5)，厚涂质感，笔触明显，古典油画，禁止平涂禁止3D，' },
+  { id: 'soul_abstract', name: '灵魂画手风', icon: '🤪', desc: '极简线条，沙雕风格', category: '艺术', prompt_prefix: '(灵魂画手风:1.5)，极简线条，沙雕风格，简笔涂鸦，禁止精致禁止写实，' },
+  { id: 'abstract_art', name: '抽象艺术风', icon: '🔷', desc: '几何图形，立体主义', category: '艺术', prompt_prefix: '(抽象艺术风:1.5)，几何图形，立体主义，现代艺术，禁止写实禁止具象，' },
+  
+  // 小说风格
+  { id: 'xuanhuan_fantasy', name: '玄幻修炼风', icon: '🔮', desc: '仙气飘渺，法宝灵器', category: '小说', prompt_prefix: '(玄幻修炼风:1.5)，仙气飘渺，法宝灵器，修仙元素，灵力光效，古风服饰，禁止现代禁止科技，' },
+  { id: 'western_fantasy', name: '西方奇幻风', icon: '🐉', desc: '魔法元素，精灵龙族', category: '小说', prompt_prefix: '(西方奇幻风:1.5)，魔法元素，精灵龙族，中世纪风格，魔法阵，禁止东方禁止科技，' },
+  { id: 'wuxia_ink', name: '水墨武侠风', icon: '⚔️', desc: '写意山水，侠客剑影', category: '小说', prompt_prefix: '(水墨武侠风:1.5)，写意山水，侠客剑影，中国风水墨，泼墨效果，古装侠客，禁止现代禁止西方，' },
+  { id: 'xianxia_clouds', name: '仙侠云霄风', icon: '☁️', desc: '云海仙境，飞剑御风', category: '小说', prompt_prefix: '(仙侠云霄风:1.5)，云海仙境，飞剑御风，仙人风骨，飘逸长袍，禁止现代禁止科技，' },
+  { id: 'urban_modern', name: '都市现代风', icon: '🏙️', desc: '繁华城市，时尚现代', category: '小说', prompt_prefix: '(都市现代风:1.5)，繁华城市，时尚现代，都市生活，现代服饰，禁止古风禁止奇幻，' },
+  { id: 'military_style', name: '硬核军事风', icon: '🎖️', desc: '热血战场，铁血军魂', category: '小说', prompt_prefix: '(硬核军事风:1.5)，热血战场，铁血军魂，军事装备，战争场面，禁止奇幻禁止卡通，' },
+  { id: 'history_classic', name: '历史古典风', icon: '📜', desc: '宫廷殿堂，古装人物', category: '小说', prompt_prefix: '(历史古典风:1.5)，宫廷殿堂，古装人物，历史场景，传统服饰，禁止现代禁止科技，' },
+  { id: 'scifi_space', name: '科幻星际风', icon: '🚀', desc: '太空飞船，未来科技', category: '小说', prompt_prefix: '(科幻星际风:1.5)，太空飞船，未来科技，宇宙背景，科幻装甲，禁止古风禁止奇幻，' },
+  { id: 'suspense_dark', name: '悬疑暗黑风', icon: '🔍', desc: '神秘氛围，暗色调', category: '小说', prompt_prefix: '(悬疑暗黑风:1.5)，神秘氛围，暗色调，阴影效果，惊悚感，禁止明亮禁止卡通，' },
+];
